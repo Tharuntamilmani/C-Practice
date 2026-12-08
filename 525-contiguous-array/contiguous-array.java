@@ -1,7 +1,7 @@
 class Solution {
     public int findMaxLength(int[] nums) {
         int n = nums.length;
-        Map<Integer,Integer> mp = new HashMap<>();
+        HashMap<Integer,Integer> mp = new HashMap<>();
         int sum=0;
         int sl=0;
         for(int i=0;i<n;i++){
